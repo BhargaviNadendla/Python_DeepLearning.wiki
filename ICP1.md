@@ -4,10 +4,46 @@
 ## Question 1
 **State differences between Python 2 and Python 3 version. Write a Python program to get the Python version you are using.**
 
-Key differences are: <br>
+**Key differences are**: <br>
 1. Taking the input from the user changed from `raw_input()` to `input()`
 2. Printing the value changed from `print " "` to `print()`
 3. Integer Division: Python 2 doesn't return the full floating point quotient in division. For example the quotient of the division 1/2 is returned as 0 instead of 0.5. In python 3 integer division 1/2 is returned as 0.5
-4. 
+4. Unicode: Python 3 stores strings as unicode by default whereas in python 2 to store a string as unicode, we need to store it as `"string_name"`
+5. Outputting errors or exceptions: Python 3 has a different syntax of raising error, i.e., `raise IOError(“your error message”)` whereas in python 2, `raise IOError, “your error message " `
+
+**Program 1**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/version_prog.PNG)
+<br>
+
+**Output:**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/version_output.PNG)
+<br>
+
+**Program 2**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/Quo_rem_prog.PNG)
+<br>
+
+**Output:**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/Quo_rem_output.PNG)
+<br>
+
+**Program 3**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/name_reversr_prog.PNG)
+<br>
+
+**Output:**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/name_reversr_output.PNG)
+<br>
+
+**Program 1**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/random_prog.PNG)
+<br>
+
+**Output:**
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Documentation/random_output.PNG)
+<br>
+
+
+
 
 
