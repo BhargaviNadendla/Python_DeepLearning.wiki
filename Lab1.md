@@ -1,6 +1,7 @@
 ## Team: #5
-### Name: Sravanthi Gogadi, Class ID: 9
 ### Name: Bhargavi Nadendla, Class ID: 21
+### Name: Sravanthi Gogadi, Class ID: 9
+
 ### Youtube link: Lab1
 ## Objective
 The main aim is to learn python programming through concepts like
