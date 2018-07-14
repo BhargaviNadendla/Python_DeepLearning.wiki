@@ -38,3 +38,22 @@ The tensorflow graph is as follows:
 
 ![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/Grad_tensor.png)
 
+Case 3:
+
+Changing the optimizer to AdagradOptimizer with learning rate 0.1, num_steps 5000 and batch size of 128:
+The words embedded are as follows with the loss in each step
+
+
+
+
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/Adagrad_0.1variantloss.PNG)
+
+Case 4:
+
+Changing the optimizer to RMSOptimizer with learning rate 0.1, num_steps 5000 and batch size of 128:
+The words embedded are as follows with the loss in each step:
+
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/RMS_0.1words.PNG)
+
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/RMS_0.1variantloss.PNG)
+
