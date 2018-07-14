@@ -2,7 +2,6 @@
 ### Name: Sravanthi Gogadi, Class ID: 9
 ### Name: Bhargavi Nadendla, Class ID: 21
 ### Youtube link: 
-### Partner Wiki link: https://github.com/BhargaviNadendla/Python_DeepLearning/wiki/Lab3
 ## Introduction:
 This assignment is mainly focussed on learning the deep learning algorithms like artificial neural networks and autoencoders applied on the real world data thereby checking the loss and accuracy. We have also implemented the deep learning algorithm to text data to identify the similar words together as clusters.
 ### Problem 1:
