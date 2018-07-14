@@ -57,3 +57,6 @@ The words embedded are as follows with the loss in each step:
 
 ![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/RMS_0.1variantloss.PNG)
 
+**Observations**:
+On trying various optimizers, it is evident that for this dataset Gradient Decent Optimizer shows good results with reduced loss. On increasing the learning rate for this dataset from 0.01 to 0.1, the loss is being reduced and this is found true with all the four optimizers. Increase in num_Steps will obviously show good results since it learns from each step, how to group among them. Though, this may overfit the data sometimes.
+
