@@ -11,7 +11,7 @@ The words are embedded as follows with the loss in each step
 
 ![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/W2V_Adam_Words.PNG)
 
-https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/W2V_Adam_0.001_loss.PNG
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/W2V_Adam_0.001_loss.PNG)
 
 The loss plotted on tensorboard is as follows:
 
@@ -30,4 +30,11 @@ The words embedded are as follows with the loss in each step
 
 ![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/Grad_0.1_variantloss.PNG)
 
+The loss plotted on tensorboard is as follows:
+
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/Grad_0.1_loss.PNG)
+
+The tensorflow graph is as follows:
+
+![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab1/Documentation/Grad_tensor.png)
 
