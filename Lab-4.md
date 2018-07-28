@@ -43,6 +43,18 @@ The below screenshot shows the loss variation
 
 ![](https://github.com/BhargaviNadendla/Python_DeepLearning/blob/master/Source/Deep%20Learning/Lab2/Documentation/lstm1.PNG)
 
+## Comparing the dataset with CNN vs LSTM
+### CNN
+
+With the reuters dataset being used which is a plain text dataset, the best results were with RMSPropOptimizer with the above mentioned RMS parameters gives better accuracy and less loss. Also Adam performed well with almost nearer accuracies and loss in each step of training. When compared to other optimizers like GradientDescent, and Adagard, RMS did a better job. 
+
+### LSTM
+
+For the reuters dataset, the LSTM was applied and it showed good accuracy and loss with the RMSPropOptimizer again with a learning rate of 0.001. On increasing the learning rate, accuracy and loss varied drastically. LSTM was very slow while training data which took a lot of time with the given dataset of 4825 documents. If this has to be applied on a very large dataset, that wouldn't be an accepted issue. So, trying this on moderate size of datasets gives good results. With all the hyper parameters as mentioned above, RMSPropOptimizer showed good results
+
+### Comparision
+
+For the dataset used, CNN was better suited with the RMS optimizer or Adam's optimizer
 
 ## Cifar dataset:
 We have used Cifar dataset to apply the deep learning CNN algorithm to classify the data. In this data we have 60000 images belonging to 10 different classes namely airplane, dog,cat etc in which 50000 belong to training dataset and 10000 belong to test data.When we download the dataset we have the images available in 5 different batches which has 10000 images each. There is a requirement to process the data by loading every batch and training the neural network with the colored images accordingly.
